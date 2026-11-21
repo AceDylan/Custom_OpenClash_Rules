@@ -35,3 +35,6 @@ DOMAIN-SUFFIX,best.acedylan.us
 
 # 添加域名 steamcommunity-a.akamaihd.net
 DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
+
+# 添加域名 steamcdn-a.akamaihd.net
+DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
