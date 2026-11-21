@@ -33,12 +33,3 @@ DOMAIN-SUFFIX,www.afusekt.cn
 # 添加域名 best.acedylan.us
 DOMAIN-SUFFIX,best.acedylan.us
 
-# 添加域名 steamcommunity-a.akamaihd.net
-DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
-
-# 添加域名 steamcdn-a.akamaihd.net
-DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
-
-# 添加域名 ipv6check-http.steamserver.net
-DOMAIN-SUFFIX,ipv6check-http.steamserver.net
-
