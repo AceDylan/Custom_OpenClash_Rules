@@ -42,5 +42,3 @@ DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 # 添加域名 ipv6check-http.steamserver.net
 DOMAIN-SUFFIX,ipv6check-http.steamserver.net
 
-# 添加域名 steamserver.net
-DOMAIN-SUFFIX,steamserver.net
